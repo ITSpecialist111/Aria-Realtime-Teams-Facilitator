@@ -11,7 +11,7 @@
 
   <ItemGroup>
     <PackageReference Include="Azure.AI.VoiceLive" Version="1.2.1" />
-    <PackageReference Include="Azure.Core" Version="1.65.0" />
+    <PackageReference Include="Azure.Core" Version="1.65.1" />
     <PackageReference Include="ModelContextProtocol.Core" Version="2.4.0" />
   </ItemGroup>
 
